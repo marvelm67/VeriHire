@@ -1,0 +1,4 @@
+target = "bpfel-unknown-unknown"
+
+[build]
+target = "bpfel-unknown-unknown"
