@@ -15,7 +15,7 @@ Two connected Solana programs:
 
 ### `veri_attestation_program`
 
-Issues and manages credentials
+Issues and manages credentials (`27FRxdWsbNNQoQdZC9KQp89AsUqkXLguu1wsfxZFuUfQ`)
 
 - Create credential schemas (e.g., "Rust Bootcamp Certificate")
 - Issue immutable credentials with crypto proofs
@@ -24,7 +24,7 @@ Issues and manages credentials
 
 ### `veri_hiring_program`
 
-Handles job marketplace with automated screening
+Handles job marketplace with automated screening (`73yC4PGM2tKCCLUxAkBQggsFae7SVaFeqhHNA67VVtHe`)
 
 - Post jobs with credential requirements
 - Auto-verify applicant credentials before allowing applications
@@ -58,6 +58,11 @@ npm test             # 14 quick tests
 ```bash
 anchor deploy
 ```
+
+### Deployed Program IDs
+
+- **Attestation Program**: `27FRxdWsbNNQoQdZC9KQp89AsUqkXLguu1wsfxZFuUfQ`
+- **Hiring Program**: `73yC4PGM2tKCCLUxAkBQggsFae7SVaFeqhHNA67VVtHe`
 
 ## 💡 Usage Examples
 

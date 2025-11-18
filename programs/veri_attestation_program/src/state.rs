@@ -59,17 +59,17 @@ pub struct AttestationAccount {
 
 impl AttestationAccount {
     pub const LEN: usize = 8 + // discriminator
-        32 + // uid
-        32 + // schema
-        32 + // issuer
-        32 + // recipient
-        32 + // content_hash
-        8 + // time
-        8 + // expiration_time
-        1 + // revocable
-        1 + 32 + // ref_attestation (Option<Pubkey>)
-        1 + // revoked
-        1; // bump
+        32 + 
+        32 + 
+        32 + 
+        32 + 
+        32 + 
+        8 + 
+        8 + 
+        1 + 
+        1 + 32 + 
+        1 +
+        1; 
 
     /// Check if this attestation is currently valid
     pub fn is_valid(&self, current_time: i64) -> bool {
